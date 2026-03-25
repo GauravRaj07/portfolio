@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaurav Raj | Portfolio</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-glow"></div>
+    
+    <!-- Particles Background -->
+    <canvas id="particles-canvas"></canvas>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>GR<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#certificates" class="nav-link">Certificates</a></li>
+                <li><a href="#resume" class="nav-link">Resume</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text" data-aos="fade-right" data-aos-duration="1000">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-name">Gaurav Raj</h1>
+                <div class="hero-tagline">
+                    <span class="typing-text"></span>
+                    <span class="cursor">|</span>
+                </div>
+                <p class="hero-description">
+                    Passionate about building scalable solutions and extracting insights from data. 
+                    When I'm not coding, you'll find me on the cricket field delivering fast bowls!
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Get In Touch</span>
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/gauravrajj" target="_blank" class="social-link" data-tooltip="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/GauravRaj07" target="_blank" class="social-link" data-tooltip="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="#" target="_blank" class="social-link" data-tooltip="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="mailto:gauravr728793@gmail.com" class="social-link" data-tooltip="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image" data-aos="fade-left" data-aos-duration="1000">
+                <div class="image-container">
+                    <div class="glow-ring"></div>
+                    <div class="profile-image">
+                        <img src="profile.jpg" alt="Gaurav Raj">
+                    </div>
+                    <div class="floating-icons">
+                        <div class="float-icon" style="--delay: 0s;"><i class="fab fa-python"></i></div>
+                        <div class="float-icon" style="--delay: 0.5s;"><i class="fas fa-database"></i></div>
+                        <div class="float-icon" style="--delay: 1s;"><i class="fas fa-code"></i></div>
+                        <div class="float-icon" style="--delay: 1.5s;"><i class="fas fa-chart-line"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll to explore</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Who Am I?</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-cards">
+                    <div class="about-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Software Developer</h3>
+                        <p>Building robust applications with Python, C++, and Java. Passionate about clean code and efficient algorithms.</p>
+                    </div>
+                    <div class="about-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h3>Data Analyst</h3>
+                        <p>Transforming raw data into actionable insights using Pandas, NumPy, Power BI, and visualization techniques.</p>
+                    </div>
+                    <div class="about-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="card-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Innovator</h3>
+                        <p>Constantly exploring new technologies and creative solutions. Turning complex problems into elegant solutions.</p>
+                    </div>
+                </div>
+                <div class="about-text" data-aos="fade-up" data-aos-delay="400">
+                    <p>
+                        I'm a Computer Science student at Lovely Professional University with a CGPA of 8.7, 
+                        passionate about technology and problem-solving. My journey in tech started with a 
+                        curiosity about how things work, which evolved into a deep love for programming and data.
+                    </p>
+                    <p>
+                        I've completed intensive training in C++ Programming, Data Structures, and Algorithms, 
+                        and have hands-on experience building projects ranging from Big Integer Arithmetic Libraries 
+                        to comprehensive Data Analysis Dashboards.
+                    </p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="3">0</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="5">0</span>
+                            <span class="stat-label">Certificates</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Academic Journey</span>
+                <h2 class="section-title">Education</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="education-content">
+                <div class="education-timeline">
+                    <!-- B.Tech - Current -->
+                    <div class="edu-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="edu-marker current">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="edu-card">
+                            <div class="edu-header">
+                                <span class="edu-year">2023 - Present</span>
+                                <span class="edu-status ongoing">Ongoing</span>
+                            </div>
+                            <h3>Bachelor of Technology</h3>
+                            <p class="edu-branch">Computer Science and Engineering</p>
+                            <p class="edu-institution">
+                                <i class="fas fa-university"></i> Lovely Professional University, Phagwara, Punjab
+                            </p>
+                            <div class="edu-details">
+                                <span class="edu-cgpa"><i class="fas fa-star"></i> CGPA: 8.7</span>
+                                <span class="edu-location"><i class="fas fa-map-marker-alt"></i> Punjab</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Intermediate -->
+                    <div class="edu-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="edu-marker">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <div class="edu-card">
+                            <div class="edu-header">
+                                <span class="edu-year">2022 - 2023</span>
+                                <span class="edu-status completed">Completed</span>
+                            </div>
+                            <h3>Senior Secondary (Intermediate)</h3>
+                            <p class="edu-branch">PCM (Physics, Chemistry, Mathematics)</p>
+                            <p class="edu-institution">
+                                <i class="fas fa-school"></i> PVSS DAV Public School, Koderma, Jharkhand
+                            </p>
+                            <div class="edu-details">
+                                <span class="edu-percentage"><i class="fas fa-percentage"></i> 95%</span>
+                                <span class="edu-board"><i class="fas fa-certificate"></i> CBSE</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Matriculation -->
+                    <div class="edu-item" data-aos="fade-up" data-aos-delay="300">
+                        <div class="edu-marker">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="edu-card">
+                            <div class="edu-header">
+                                <span class="edu-year">2020 - 2021</span>
+                                <span class="edu-status completed">Completed</span>
+                            </div>
+                            <h3>Secondary (Matriculation)</h3>
+                            <p class="edu-branch">General Studies</p>
+                            <p class="edu-institution">
+                                <i class="fas fa-school"></i> Vidhya Niketan, Patna, Bihar
+                            </p>
+                            <div class="edu-details">
+                                <span class="edu-percentage"><i class="fas fa-percentage"></i> 92%</span>
+                                <span class="edu-board"><i class="fas fa-certificate"></i> CBSE</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">My Skills</span>
+                <h2 class="section-title">Technical Expertise</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-content">
+                <div class="skills-grid">
+                    <!-- Programming Languages -->
+                    <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                        <h3><i class="fas fa-code"></i> Languages</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Python</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">C++</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="80"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Java</span>
+                                    <span class="skill-percent">70%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="70"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">C</span>
+                                    <span class="skill-percent">75%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="75"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Frameworks & Libraries -->
+                    <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                        <h3><i class="fas fa-layer-group"></i> Frameworks</h3>
+                        <div class="circular-skills">
+                            <div class="circular-skill">
+                                <svg class="circle-svg" viewBox="0 0 100 100">
+                                    <circle class="circle-bg" cx="50" cy="50" r="45"></circle>
+                                    <circle class="circle-progress" cx="50" cy="50" r="45" data-percent="80"></circle>
+                                </svg>
+                                <div class="circle-content">
+                                    <i class="fas fa-table"></i>
+                                    <span>Pandas</span>
+                                </div>
+                            </div>
+                            <div class="circular-skill">
+                                <svg class="circle-svg" viewBox="0 0 100 100">
+                                    <circle class="circle-bg" cx="50" cy="50" r="45"></circle>
+                                    <circle class="circle-progress" cx="50" cy="50" r="45" data-percent="75"></circle>
+                                </svg>
+                                <div class="circle-content">
+                                    <i class="fas fa-calculator"></i>
+                                    <span>NumPy</span>
+                                </div>
+                            </div>
+                            <div class="circular-skill">
+                                <svg class="circle-svg" viewBox="0 0 100 100">
+                                    <circle class="circle-bg" cx="50" cy="50" r="45"></circle>
+                                    <circle class="circle-progress" cx="50" cy="50" r="45" data-percent="70"></circle>
+                                </svg>
+                                <div class="circle-content">
+                                    <i class="fas fa-cubes"></i>
+                                    <span>STL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Tools & Platforms -->
+                    <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+                        <h3><i class="fas fa-tools"></i> Tools & Platforms</h3>
+                        <div class="tool-tags">
+                            <div class="tool-tag"><i class="fas fa-chart-pie"></i> Power BI</div>
+                            <div class="tool-tag"><i class="fas fa-file-excel"></i> Excel</div>
+                            <div class="tool-tag"><i class="fas fa-database"></i> MySQL</div>
+                            <div class="tool-tag"><i class="fab fa-git-alt"></i> Git</div>
+                            <div class="tool-tag"><i class="fab fa-docker"></i> Docker</div>
+                            <div class="tool-tag"><i class="fas fa-chart-line"></i> Grafana</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-aos="flip-left" data-aos-delay="100">
+                    <div class="project-inner">
+                        <div class="project-front">
+                            <div class="project-image">
+                                <i class="fas fa-calculator"></i>
+                            </div>
+                            <h3>Big Integer Arithmetic</h3>
+                            <p class="project-tech">C++ • OOP • Algorithms</p>
+                        </div>
+                        <div class="project-back">
+                            <h3>Big Integer Library</h3>
+                            <p>Arbitrary-precision arithmetic library handling extremely large numbers beyond native data type limits.</p>
+                            <ul class="project-features">
+                                <li>String-based digit manipulation</li>
+                                <li>Optimized algorithms (+, -, *, /)</li>
+                                <li>Factorial & fast exponentiation</li>
+                                <li>Operator overloading</li>
+                            </ul>
+                            <a href="https://github.com/GauravRaj07" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="project-card" data-aos="flip-left" data-aos-delay="200">
+                    <div class="project-inner">
+                        <div class="project-front">
+                            <div class="project-image">
+                                <i class="fas fa-chart-area"></i>
+                            </div>
+                            <h3>Superstore Analytics</h3>
+                            <p class="project-tech">React • Node.js • PostgreSQL</p>
+                        </div>
+                        <div class="project-back">
+                            <h3>Sales Dashboard</h3>
+                            <p>Unified dashboard for mutual fund transaction monitoring with real-time analytics.</p>
+                            <ul class="project-features">
+                                <li>REST API integration</li>
+                                <li>Docker containerization</li>
+                                <li>Grafana monitoring</li>
+                                <li>Performance optimization</li>
+                            </ul>
+                            <a href="https://github.com/GauravRaj07" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="project-card" data-aos="flip-left" data-aos-delay="300">
+                    <div class="project-inner">
+                        <div class="project-front">
+                            <div class="project-image">
+                                <i class="fas fa-car"></i>
+                            </div>
+                            <h3>Car Sales Dashboard</h3>
+                            <p class="project-tech">Python • Pandas • Power BI</p>
+                        </div>
+                        <div class="project-back">
+                            <h3>Car Sales Analytics</h3>
+                            <p>Interactive dashboard analyzing car sales data with insights on trends, pricing, and performance metrics.</p>
+                            <ul class="project-features">
+                                <li>Data cleaning with Pandas</li>
+                                <li>Interactive Power BI visualizations</li>
+                                <li>Sales trend analysis</li>
+                                <li>Price prediction models</li>
+                            </ul>
+                            <a href="https://github.com/GauravRaj07/car-sales-dashboard" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="certificates">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Achievements</span>
+                <h2 class="section-title">Certificates</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="certificates-grid">
+                <!-- Certificate 1 - CSE Pathshala -->
+                <div class="certificate-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="certificate-preview">
+                        <div class="cert-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="cert-overlay">
+                            <button class="preview-btn" onclick="openModal('C++ Programming: OOPs and DSA', 'CSE Pathshala', 'Aug 2025')">
+                                <i class="fas fa-eye"></i> Preview
+                            </button>
+                        </div>
+                    </div>
+                    <div class="certificate-info">
+                        <h3>C++ Programming: OOPs and DSA</h3>
+                        <p class="cert-issuer"><i class="fas fa-graduation-cap"></i> CSE Pathshala</p>
+                        <p class="cert-date"><i class="fas fa-calendar"></i> August 2025</p>
+                        <a href="cse_pathshala_certificate.jpg" class="download-btn" download>
+                            <i class="fas fa-download"></i> Download Certificate
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Certificate 2 - NPTEL -->
+                <div class="certificate-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="certificate-preview">
+                        <div class="cert-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="cert-overlay">
+                            <button class="preview-btn" onclick="openModal('Privacy and Security in Online Social Media', 'NPTEL', 'Apr 2025')">
+                                <i class="fas fa-eye"></i> Preview
+                            </button>
+                        </div>
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Privacy and Security in Online Social Media</h3>
+                        <p class="cert-issuer"><i class="fas fa-university"></i> NPTEL</p>
+                        <p class="cert-date"><i class="fas fa-calendar"></i> April 2025</p>
+                        <a href="nptel_privacy_certificate.png" class="download-btn" download>
+                            <i class="fas fa-download"></i> Download Certificate
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Certificate 3 - SQL Simplilearn -->
+                <div class="certificate-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="certificate-preview">
+                        <div class="cert-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div class="cert-overlay">
+                            <button class="preview-btn" onclick="openModal('Introduction to SQL', 'Simplilearn', 'Mar 2024')">
+                                <i class="fas fa-eye"></i> Preview
+                            </button>
+                        </div>
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Introduction to SQL</h3>
+                        <p class="cert-issuer"><i class="fas fa-graduation-cap"></i> Simplilearn</p>
+                        <p class="cert-date"><i class="fas fa-calendar"></i> March 2024</p>
+                        <a href="6210064_Introduction_to_SQL_4993261.pdf" class="download-btn" download>
+                            <i class="fas fa-download"></i> Download PDF
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Certificate 4 - Python Simplilearn -->
+                <div class="certificate-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="certificate-preview">
+                        <div class="cert-icon">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <div class="cert-overlay">
+                            <button class="preview-btn" onclick="openModal('Python for Beginners', 'Simplilearn', 'Feb 2024')">
+                                <i class="fas fa-eye"></i> Preview
+                            </button>
+                        </div>
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Python for Beginners</h3>
+                        <p class="cert-issuer"><i class="fas fa-graduation-cap"></i> Simplilearn</p>
+                        <p class="cert-date"><i class="fas fa-calendar"></i> February 2024</p>
+                        <a href="6210064_Python_for_Beginners_4855816-1.pdf" class="download-btn" download>
+                            <i class="fas fa-download"></i> Download PDF
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Certificate 5 - Udemy Leadership -->
+                <div class="certificate-card" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="certificate-preview">
+                        <div class="cert-icon">
+                            <i class="fas fa-users-cog"></i>
+                        </div>
+                        <div class="cert-overlay">
+                            <button class="preview-btn" onclick="openModal('The Complete Leadership Mystery Course', 'Udemy', 'Oct 2023')">
+                                <i class="fas fa-eye"></i> Preview
+                            </button>
+                        </div>
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Leadership Mystery Course</h3>
+                        <p class="cert-issuer"><i class="fas fa-laptop"></i> Udemy</p>
+                        <p class="cert-date"><i class="fas fa-calendar"></i> October 2023</p>
+                        <a href="udemy_leadership_certificate.png" class="download-btn" download>
+                            <i class="fas fa-download"></i> Download Certificate
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Extracurricular Activities Section -->
+    <section id="extracurricular" class="extracurricular">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Beyond Academics</span>
+                <h2 class="section-title">Extracurricular Activities</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="extra-content">
+                <!-- Cricket Achievement Card -->
+                <div class="extra-card main-achievement" data-aos="fade-up" data-aos-delay="100">
+                    <div class="extra-header">
+                        <div class="extra-icon cricket-icon">
+                            <i class="fas fa-baseball-ball"></i>
+                        </div>
+                        <div class="extra-title">
+                            <h3>Professional Cricket Career</h3>
+                            <p class="extra-role">Fast Bowler | All-Rounder</p>
+                        </div>
+                    </div>
+                    <div class="extra-body">
+                        <p class="extra-summary">
+                            Represented Jharkhand at multiple age-group levels and currently competing 
+                            at the national level. Bringing the same dedication, discipline, and 
+                            competitive spirit from the cricket field to my technical pursuits.
+                        </p>
+                        <div class="achievement-timeline">
+                            <div class="timeline-item" data-aos="fade-left" data-aos-delay="200">
+                                <div class="timeline-marker current"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-year">U-23 Currently</span>
+                                    <h4>Jharkhand State Team</h4>
+                                    <p>Currently representing Jharkhand in Under-23 category</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item" data-aos="fade-left" data-aos-delay="300">
+                                <div class="timeline-marker current"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-year">Present</span>
+                                    <h4>North Zone - Vizzy Trophy</h4>
+                                    <p>Selected to represent North Zone in the prestigious Vizzy Trophy tournament</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item" data-aos="fade-left" data-aos-delay="400">
+                                <div class="timeline-marker current"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-year">Present</span>
+                                    <h4>Lovely Professional University - AIU</h4>
+                                    <p>Representing LPU in All India University (AIU) Tournament</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item" data-aos="fade-left" data-aos-delay="500">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-year">U-19</span>
+                                    <h4>Jharkhand State Team</h4>
+                                    <p>Represented Jharkhand in Under-19 category</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skills-gained">
+                            <h4><i class="fas fa-lightbulb"></i> Skills Developed Through Cricket</h4>
+                            <div class="skill-tags">
+                                <span><i class="fas fa-users"></i> Teamwork</span>
+                                <span><i class="fas fa-chess"></i> Strategic Thinking</span>
+                                <span><i class="fas fa-bullseye"></i> Precision</span>
+                                <span><i class="fas fa-heart"></i> Discipline</span>
+                                <span><i class="fas fa-mountain"></i> Resilience</span>
+                                <span><i class="fas fa-clock"></i> Time Management</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Resume</span>
+                <h2 class="section-title">My CV</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="resume-content" data-aos="fade-up" data-aos-delay="200">
+                <div class="resume-card">
+                    <div class="resume-preview">
+                        <div class="preview-icon">
+                            <i class="fas fa-file-pdf"></i>
+                        </div>
+                        <h3>Gaurav Raj - Resume</h3>
+                        <p>Computer Science & Engineering Student</p>
+                        <div class="resume-details">
+                            <span><i class="fas fa-graduation-cap"></i> B.Tech CSE</span>
+                            <span><i class="fas fa-star"></i> CGPA: 8.7</span>
+                            <span><i class="fas fa-map-marker-alt"></i> LPU, Punjab</span>
+                        </div>
+                    </div>
+                    <div class="resume-actions">
+                        <a href="GDCV.docx" class="btn btn-primary btn-large" download>
+                            <i class="fas fa-download"></i>
+                            <span>Download CV</span>
+                        </a>
+                        <button class="btn btn-secondary btn-large" onclick="openResumePreview()">
+                            <i class="fas fa-eye"></i>
+                            <span>Preview</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Contact</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right" data-aos-delay="100">
+                    <h3>Let's Talk</h3>
+                    <p>Have a project in mind or want to collaborate? Feel free to reach out!</p>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-detail">
+                                <span>Email</span>
+                                <a href="mailto:gauravr728793@gmail.com">gauravr728793@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-detail">
+                                <span>Phone</span>
+                                <a href="tel:+917903899287">+91 7903899287</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-detail">
+                                <span>WhatsApp</span>
+                                <a href="https://wa.me/917903899287" target="_blank">Chat on WhatsApp</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-detail">
+                                <span>Location</span>
+                                <p>Phagwara, Punjab, India</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper" data-aos="fade-left" data-aos-delay="200">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" name="name" id="name" required>
+                            <label for="name">Your Name</label>
+                            <span class="input-border"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" id="email" required>
+                            <label for="email">Your Email</label>
+                            <span class="input-border"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="subject" id="subject" required>
+                            <label for="subject">Subject</label>
+                            <span class="input-border"></span>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" id="message" rows="5" required></textarea>
+                            <label for="message">Your Message</label>
+                            <span class="input-border"></span>
+                        </div>
+                        <input type="hidden" name="_replyto" value="gauravr728793@gmail.com">
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                            <div class="btn-glow"></div>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-glow"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>GR<span class="logo-bracket">/&gt;</span>
+                </div>
+                <p class="footer-text">Crafted with <i class="fas fa-heart"></i> by Gaurav Raj</p>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/gauravrajj" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/GauravRaj07" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="mailto:gauravr728793@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+                <p class="copyright">&copy; 2025 Gaurav Raj. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Certificate Modal -->
+    <div class="modal" id="cert-modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <div class="modal-body">
+                <div class="modal-icon">
+                    <i class="fas fa-certificate"></i>
+                </div>
+                <h3 id="modal-title">Certificate Title</h3>
+                <p id="modal-issuer">Issuer</p>
+                <p id="modal-date">Date</p>
+                <p class="modal-note">Certificate PDF available for download</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Resume Preview Modal -->
+    <div class="modal" id="resume-modal">
+        <div class="modal-content modal-large">
+            <span class="modal-close" onclick="closeResumeModal()">&times;</span>
+            <div class="modal-body">
+                <h3>Resume Preview</h3>
+                <div class="resume-preview-content">
+                    <div class="resume-sections">
+                        <div class="resume-sec">
+                            <h4><i class="fas fa-user"></i> Profile</h4>
+                            <p>Computer Science student passionate about software development and data analysis.</p>
+                        </div>
+                        <div class="resume-sec">
+                            <h4><i class="fas fa-graduation-cap"></i> Education</h4>
+                            <p><strong>Lovely Professional University</strong> - B.Tech CSE (CGPA: 7.9)</p>
+                            <p><strong>Vidhya Niketan</strong> - Intermediate (78.4%)</p>
+                            <p><strong>PVSS DAV Public School</strong> - Matriculation (84.8%)</p>
+                        </div>
+                        <div class="resume-sec">
+                            <h4><i class="fas fa-code"></i> Skills</h4>
+                            <p>Python, C++, Java, C, Pandas, NumPy, STL, Power BI, MySQL</p>
+                        </div>
+                        <div class="resume-sec">
+                            <h4><i class="fas fa-project-diagram"></i> Projects</h4>
+                            <p>Big Integer Arithmetic Library, Superstore Sales Dashboard</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="GDCV.docx" class="btn btn-primary" download>
+                    <i class="fas fa-download"></i> Download Full CV
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- AOS Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
